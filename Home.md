@@ -23,7 +23,7 @@ Returns information about surfing conditions at a specific beach ID, including t
 
 ```
 curl -I -X GET
-"https://api.openweathermap.org/data/2.5/surfreport?zip=95050&appid=APIKEY&units=imperial&days=2"
+"https://api.openweathermap.org/data/2.5/surfreport?zip=95050&appid=788de56e0f5e3f7f8f7fb1f7cb9701c0&units=imperial&days=2"
 ```
 
 (In the above code, replace `APIKEY` with your actual API key.)
@@ -34,7 +34,7 @@ curl -I -X GET
 {
     "surfreport": [
         {
-            "beach": "Santa Cruz",
+            "beach": "Salthill",
             "monday": {
                 "1pm": {
                     "tide": 5,
